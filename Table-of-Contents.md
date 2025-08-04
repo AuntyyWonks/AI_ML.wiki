@@ -1,4 +1,3 @@
-## Table of Contents
 1. [Project Overview](#project-overview)
 2. [System Architecture](#system-architecture)
 3. [Backend Documentation](#backend-documentation)
